@@ -3,7 +3,7 @@
     "short_name": "Challenge",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#46178F",
+    "background_color": "#FFFFFF",
     "theme_color": "#46178F",
     "description": "Quiz-Spiel für den Physikunterricht: Lehrkraft startet, Klasse spielt mit dem Handy.",
     "prefer_related_applications": false,
